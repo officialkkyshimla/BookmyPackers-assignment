@@ -20,7 +20,7 @@ export default function DashboardPage() {
         if (data.success) {
           setProviders(data.providers);
           if (data.providers.length > 0) {
-            setSelectedProvider(data.providers[0]._1];
+            setSelectedProvider(data.providers[0]._1);
           }
         }
       } catch {
